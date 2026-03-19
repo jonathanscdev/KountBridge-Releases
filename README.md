@@ -2,9 +2,8 @@
   <h1>KountBridge</h1>
   <p><strong>El puente oficial de conexión entre TikTok Live y Fortnite para KountLive.</strong></p>
   
-  <a href="https://github.com/jonathanscdev/KountBridge-Releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/jonathanscdev/KountBridge-Releases?style=for-the-badge&color=success&label=Última%20Versión" alt="Última Versión" />
-  </a>
+  [![Última Versión](https://img.shields.io/github/v/release/jonathanscdev/KountBridge-Releases?style=for-the-badge&color=success&label=Ultima%20Version)](https://github.com/jonathanscdev/KountBridge-Releases/releases/latest)
+
 </div>
 
 ---
